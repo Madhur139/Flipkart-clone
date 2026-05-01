@@ -1,0 +1,541 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+
+}
+body{
+height:auto;
+width: 100vw;
+}
+header{
+width: 90%;
+height: 33%;
+position: sticky;
+top: 0;
+background-color: white;
+border-radius: 12px;
+margin-left: 70px; 
+
+}
+.sticky{
+    position: sticky;
+top: 0;
+
+}
+.top-bar{
+display: flex;
+justify-content:space-around;
+align-items: center;
+height: 35%;
+width: 99%;
+
+}
+#top-buttons{
+gap: 19px;
+width: 50%;
+display: flex;
+margin: 9px;
+
+}
+#top-buttons button{
+width: 115px;
+height: 45px;
+border-radius: 11px;
+border: none;
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+font-size: medium;
+
+}
+#Flipkart-btn{
+background-color: rgb(245, 245, 10);
+display: flex;
+}
+#travels-btn{
+background-color: rgb(228, 227, 227);
+display: flex;
+
+
+
+}
+#Flipkart-btn img,#travels-btn img{
+    height: 25px;
+width: 25px;
+
+}
+#location a{
+text-decoration: none;
+}
+.search-section{
+
+height: 30%;
+width: 99%;
+display: flex;
+justify-content:space-around;
+align-items: center;
+margin: 9px;
+}
+#search-bar{
+border: 2px solid rgb(140, 215, 240);
+height:70% ;
+width:70%;
+padding: 11px;
+border-radius: 11px;
+
+}
+#search-bar input{
+width: 80%;
+outline: none;
+border: none;
+font-size: large;
+
+
+}
+#connection{
+width: 20%;
+margin: 9px;
+
+
+}
+#connection-btn{
+width: 100%;
+display: flex;
+justify-content: space-between;
+list-style: none;
+
+}
+nav{
+width: 98%;
+height: 35%;
+border-top: 1px solid rgb(168, 167, 167);
+border-bottom: 1px solid rgb(184, 183, 183);
+display: flex;
+gap: 33px;
+margin: 10px;
+
+}
+.nav-items{
+width: 5%;
+height: auto;
+justify-content:center;
+align-items: center;
+display: flex;
+flex-direction: column;
+cursor: pointer;
+}
+.nav-items img{
+height: 35px;
+width: 37px;}
+
+#slider {
+    display: flex;
+    width: 100%;
+    height: 300px;
+    overflow: auto;
+    margin-bottom: 22px;
+}
+
+
+#slides {
+    width: 150%;
+    height: 100%;
+    display: flex;
+    gap: 30px;
+   
+}
+
+#slides img {
+    width: 490px;
+    height: 100%;
+    border-radius: 19px;
+}
+::-webkit-scrollbar{
+    display: none;
+}
+
+main{
+ height: auto;
+ width: 100%;
+ /* background-color: lightgray; */
+overflow: hidden;
+padding-top: 12px;
+margin-bottom: 0px;
+/* margin-left: 70px; */
+
+}
+.main{
+     width: 90%;
+     margin-left: 70px;
+
+
+
+
+}
+#main-2{
+width: 100%;
+
+
+}
+#container{
+  
+width: 90vw;
+background-color: rgb(246, 206, 246);
+height:40vh;
+border-radius: 22px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 5px;
+
+}
+#still-look{
+width: 85vw;
+} 
+
+#inner-container{
+width: 97%;
+height: 80%;
+background-color: white;
+border-radius: 22px;
+color: rgb(84, 83, 83);
+flex-direction: row;
+display: flex;
+
+}
+.box{
+width:20% ;
+height: 97%;
+border: 2px solid rgb(201, 198, 205);
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+border-radius: 22px;
+margin: 5px;
+
+
+}
+.box img{
+
+width: 70%;
+height: 85%;
+border-radius: 12px;
+}
+#ad-blc{
+display: flex;
+flex-direction: row;
+margin-top: 30px;
+margin-left: 52px;
+}
+.ad{
+width: 100%;
+height: 50%;
+
+
+}
+.ad img{
+    width: 80%;
+     border-radius: 22px;
+}
+#brands-Sportlight{
+height: 80%;
+width: 100%;
+margin-top: 12px;}
+
+#brands-Sportlight img{
+width: 100%;
+height:20%;
+border-radius: 22px;
+margin-top: 12px;
+margin-bottom: 12px;
+}
+#trends{
+width: 90vw;
+background-color: rgb(168, 243, 243);
+height: 40vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+border-radius: 22px;
+gap: 12px;
+
+}
+#on-everybody{
+    width: 97%;
+}
+#inner-container-2{
+background-color: white;
+width: 97%;
+height: 80%;
+display: flex;
+flex-direction: row;
+border-radius: 22px;
+
+font-size: small;
+color: rgb(43, 42, 42);
+
+}
+.trends{
+height:97% ;
+width: 20%;
+justify-content: center;
+align-items: center;
+display: flex;
+border-radius: 22px;
+border: 2px solid rgb(149, 148, 148);
+margin: 5px;
+flex-direction: column;
+
+}
+.trends img{
+width: 50%;
+height: 80%;
+}
+#for-genz{
+display:flex;
+align-items: center;
+margin-right: 22px;
+margin-left: 22px;
+margin-top: 22px;
+}
+
+#for-genz img{
+width:70px;
+height: 60px;
+justify-content: space-around;
+align-items: center;
+display: flex;
+/* border: 2px solid red; */
+}
+.genz{
+  margin-right:28px ;
+justify-content: center;
+align-items: center;
+text-align: center;
+text-decoration: rgb(47, 47, 47);
+img{
+    margin-bottom: 5px;
+}
+margin-bottom:12px;
+} 
+
+
+#inner-container-3{
+
+display: flex;
+margin-top: 12px;
+height: 400px;
+/* justify-content: space-evenly; */
+
+
+}
+#suggested{
+
+display: flex;
+justify-content: space-between;
+
+width: 98%;
+margin-left: 12px;
+/* margin-right: 12px; */
+
+}
+#suggested i{
+background-color: rgb(37, 12, 229);
+color: white;
+width: 40px;
+display: flex;
+justify-content: center;
+align-items: center;
+border-radius: 22px;
+
+}
+.suggestion{
+/* border: 3px solid rgb(141, 138, 138); */
+border-radius: 22px;
+margin-right: 12px;
+margin-left: 22px;
+
+
+
+}
+.phones{
+    color: rgb(139, 137, 137);
+
+
+    
+}
+.suggestion img{
+    width: 95%;
+    height: 85%;
+   /* border-radius: 22px; */
+}
+
+#special img{
+    width: 100%;
+    height: 100%;
+
+
+
+}
+#container-4{
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+overflow: auto;
+
+
+}
+
+.box-2 img{
+    width: 350px;
+    padding: 22px;
+    border-radius: 22px;}
+
+#inner-container-4{
+
+display: flex;
+margin-top: 12px;
+height: 400px;
+/* justify-content: space-evenly; */
+
+
+}
+.suggestion-2{
+
+border-radius: 22px;
+margin-right: 12px;
+margin-left: 22px;
+
+
+
+}
+.phones-2{
+    color: rgb(139, 137, 137);
+
+
+    
+}
+.suggestion-2 img{
+    width: 95%;
+    height: 85%;
+}
+
+
+
+
+
+
+
+
+
+
+#theory{
+background-color: rgb(237, 232, 232);
+font-style: inherit;
+font-size: large;
+color: rgb(170, 166, 166);
+
+padding-bottom: 10px;
+
+}
+#question{
+margin-left: 20px;
+color: rgb(75, 74, 74);
+font-size: small;
+
+height: 50px;
+
+display: flex; 
+align-items: center;
+}
+.theory-2{
+margin-left:22px ;
+margin-bottom: 7px;
+margin-right: 10px;
+}
+.theory-1{
+    margin-bottom: 22px;
+    margin: 22px;
+    margin-top: 22px;
+}
+.theory-3{
+    margin-left: 22px;
+   margin-top: 5px;
+   margin-bottom: 10px;
+}
+.theory-4{
+margin-left: 22px;
+color: gray;
+font-size: medium;
+
+
+}
+
+footer{
+background-color: rgb(33, 32, 32);
+color: white;
+width: 100%;
+height: auto;
+padding: 21px;
+/* margin-bottom: 100px; */
+font-size: small;
+}
+#footer-one{
+display: flex;
+justify-content: space-evenly;
+padding-bottom: 21px;
+padding-top: 30px;
+
+}
+#footer-two ul{
+display: flex;
+justify-content:space-evenly;
+align-items: center;
+border-top: 2px solid gray;
+padding: 19px;
+
+
+}
+#footer-one ul,#footer-two ul{
+    list-style: none;
+}
+
+
+.list-img img{
+    height:15px ;
+    
+  
+
+}
+#Social{
+margin-top: 22px;
+  color: gray;
+display: flex;
+justify-content: space-evenly;
+width: 100px;
+gap: 15px;
+
+}
+#mail-social{
+    border-left: 1px solid gray;
+   padding: 22px;
+ padding-top: 0%;
+}
+
+#social-btn{
+padding-top: 21px;
+color: gray;
+
+}
+#about{
+    color: gray;
+    padding-bottom: 15px;
+}
+#instagram img{
+    height: 25px;
+    width: 30px;
+}
